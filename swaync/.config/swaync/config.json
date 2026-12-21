@@ -40,7 +40,7 @@
       "run-on": "action"
     },
     "sound-script": {
-      "exec": "bash /home/rcoff/.config/swaync/Sound.sh",
+      "exec": "sh -c 'bash \"$HOME/.config/swaync/Sound.sh\"'",
       "app-name": "^(?!.*([Ss]potify)" // all except spotify
     }
   },

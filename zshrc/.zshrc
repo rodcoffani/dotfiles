@@ -20,11 +20,10 @@ source /usr/share/doc/find-the-command/ftc.zsh noprompt info
 source $HOME/.zsh_mgc
 
 # bun completions
-[ -s "/home/rcoff/.bun/_bun" ] && source "/home/rcoff/.bun/_bun"
-
+[ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"
 # bun
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
 
 # Created by `pipx` on 2026-01-27 09:59:21
-export PATH="$PATH:/home/rcoff/.local/bin"
+export PATH="$PATH:$HOME/.local/bin"
