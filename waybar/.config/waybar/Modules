@@ -104,7 +104,8 @@
 	"tooltip-format-connected": "{device_enumerate}",
 	"tooltip-format-enumerate-connected": " {device_alias} 󰂄{device_battery_percentage}%",
 	"tooltip": true,
-	"on-click": "blueman-manager",
+	"on-click": "$HOME/.config/hypr/scripts/bluetooth-menu.sh",
+	"on-click-right": "$HOME/.config/hypr/scripts/bluetooth-menu.sh --advanced",
 },
 "clock": {
 	"interval": 1,
@@ -275,7 +276,8 @@
 	"format-icons": [
 		"󰤯", "󰤟", "󰤢", "󰤥", "󰤨"
 	],
-	"on-click-right": "ghostty -e nmtui"
+	"on-click": "$HOME/.config/hypr/scripts/wifi-menu.sh",
+	"on-click-right": "$HOME/.config/hypr/scripts/wifi-menu.sh --advanced"
 },
 "network#speed": {
 	"interval": 1,
@@ -328,7 +330,8 @@
 	// "on-click-right": "pavucontrol -t 3",
 	// "on-scroll-up": "$HOME/.config/hypr/scripts/Volume.sh --inc",
 	// "on-scroll-down": "$HOME/.config/hypr/scripts/Volume.sh --dec",
-  "on-click": "pavucontrol -t 3",
+  "on-click": "$HOME/.config/hypr/scripts/audio-menu.sh",
+  "on-click-right": "$HOME/.config/hypr/scripts/audio-menu.sh --advanced output",
 	"tooltip-format": "{icon} {desc} | {volume}%",
 	"smooth-scrolling-threshold": 1,
 },
@@ -359,7 +362,8 @@
 	// "on-click-right": "pavucontrol -t 4",
 	// "on-scroll-up": "$HOME/.config/hypr/scripts/Volume.sh --mic-inc",
 	// "on-scroll-down": "$HOME/.config/hypr/scripts/Volume.sh --mic-dec",
-  "on-click": "pavucontrol -t 4",
+  "on-click": "$HOME/.config/hypr/scripts/audio-menu.sh input",
+  "on-click-right": "$HOME/.config/hypr/scripts/audio-menu.sh --advanced input",
 	"tooltip-format": "{source_desc} | {source_volume}%",
 	"scroll-step": 5,
 },
