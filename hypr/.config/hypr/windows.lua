@@ -31,3 +31,15 @@ hl.window_rule({
   match = { class = "^[oO]bsidian" },
   workspace = "1",
 })
+
+-- Floating terminal tools launched from the quick-setting menus.
+hl.window_rule({
+  name = "quick-menu-terminal-tools",
+  match = {
+    class = "^com\\.mitchellh\\.ghostty$",
+    title = "^(Wi-Fi|Bluetooth|Audio) Settings$",
+  },
+  float = true,
+  center = true,
+  size = "900 600",
+})

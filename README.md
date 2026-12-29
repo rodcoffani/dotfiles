@@ -1,6 +1,15 @@
 # dotfiles
 Arch Hyprland dotfiles
 
+## Browser shortcuts
+
+- `SUPER + SHIFT + B` — default browser (`browser-launcher.sh`)
+- `SUPER + SHIFT + ALT + B` — default browser in private/incognito mode
+
+The default browser is resolved through XDG (`xdg-settings` / `xdg-mime`). Private mode
+uses the browser's `new-private-window` desktop action when available, with fallbacks
+for Firefox, Zen, Vivaldi, Chrome/Chromium, and Opera commands.
+
 ## Quick settings menus
 
 - `SUPER + CTRL + N` — Wi-Fi menu (`nmcli` + `wofi`)

@@ -40,6 +40,10 @@ hl.bind("switch:on:Lid Switch", hl.dsp.exec_cmd("pkill hyprlock; hyprlock"))
 -- Clipboard manager.
 hl.bind(mainMod .. " + V", hl.dsp.exec_cmd("copyq show"))
 
+-- Default browser and private/incognito window.
+hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd(scriptsDir .. "/browser-launcher.sh"))
+hl.bind(mainMod .. " + SHIFT + ALT + B", hl.dsp.exec_cmd(scriptsDir .. "/browser-launcher.sh --private"))
+
 -- Quick settings menus.
 hl.bind(mainMod .. " + CTRL + N", hl.dsp.exec_cmd(scriptsDir .. "/wifi-menu.sh"))
 hl.bind(mainMod .. " + CTRL + B", hl.dsp.exec_cmd(scriptsDir .. "/bluetooth-menu.sh"))

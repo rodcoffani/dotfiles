@@ -33,9 +33,9 @@
 
 "custom/browser": {
 	"format": " ",
-	"on-click": "firefox",
+	"on-click": "$HOME/.config/hypr/scripts/browser-launcher.sh",
 	"tooltip": true,
-	"tooltip-format": "Launch Browser",
+	"tooltip-format": "Launch Default Browser",
 },
 
 "custom/settings": {
